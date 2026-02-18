@@ -8,3 +8,5 @@ usuario ={
 print(usuario["nome"])
 print(usuario["idade"])
 print(usuario["ativo"])
+
+"10"
